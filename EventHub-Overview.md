@@ -5,4 +5,13 @@
 * Built in support with another Azure tech
 * 1 day retention of events and can be increased
 
+## Event Hub vs IoT Hub
+* **Communication:** Device to cloud and cloud to device communication in IoT hub
+* **Protocols:** IoT hub support MQTT along with HTTPS, AMQP
+* **# of connection:** IoT support millions of simultaneously connected devices
+* **Device Management:** IoT hub as integrated device management support
+* **Authentication:** IoT support individual authentication per device vs shared key access
+
+
+
  
