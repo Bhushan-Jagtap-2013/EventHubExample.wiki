@@ -16,6 +16,9 @@
 * Application to send data to EventHub
 * Application to read data from EventHub
 
+## Event Hub Creation
+* Namespace can group EventHub together upto 10
+* 1 Throughput unit = 1 MB/s or 1000 events/s ingress AND 2 MB/s or 2000 events/s egress
 
 
  
