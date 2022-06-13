@@ -12,6 +12,10 @@
 * **Device Management:** IoT hub as integrated device management support
 * **Authentication:** IoT support individual authentication per device vs shared key access
 
+## Project outline
+* Application to send data to EventHub
+* Application to read data from EventHub
+
 
 
  
