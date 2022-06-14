@@ -19,6 +19,11 @@
 ## Event Hub Creation
 * Namespace can group EventHub together upto 10
 * 1 Throughput unit = 1 MB/s or 1000 events/s ingress AND 2 MB/s or 2000 events/s egress
+* Auto inflate allows to increase throughput automatically. Manually decrease later.
+* Distributed in partitions in Round Robin. # of partitions does not increase cost.
+* Free 84 GB storage per day.
+* #partitions = #concurrent readers.
+* **Can not change number of partitions after creation.**
 
 
  
