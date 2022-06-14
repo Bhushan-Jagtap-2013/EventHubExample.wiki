@@ -24,6 +24,7 @@
 * Free 84 GB storage per day.
 * #partitions = #concurrent readers.
 * **Can not change number of partitions after creation.**
+* Increase in partition increases number of concurrent connections.
 
 
  
