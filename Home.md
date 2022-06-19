@@ -1,2 +1,2 @@
-- [Event Hub and Project Overview](https://github.com/Bhushan-Jagtap-2013/EventHubExample/wiki/Event-Hub-and-Project-Overview)
+- [Event Hub](https://github.com/Bhushan-Jagtap-2013/EventHubExample/wiki/Event-Hub)
 - [Project overview](https://github.com/Bhushan-Jagtap-2013/EventHubExample/wiki/Project-Overview)
