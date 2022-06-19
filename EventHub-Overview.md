@@ -26,5 +26,10 @@
 * **Can not change number of partitions after creation.**
 * Increase in partition increases number of concurrent connections.
 
+## Development
+- Create SAS token for EventHub instead of using one at EventHub Namespace.
+
+## Setup for project
+- Update connection string in App.json 
 
  
