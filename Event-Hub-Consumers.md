@@ -8,10 +8,12 @@
 
 ## Partitions
 - Set the number of your partitions to the anticipated number of concurrent consumers.
+- Events are only ordered within partitions.
+- If event order is required, use event partition key to send single type of events.
 
 ## Event Hub Processor Client vs Host class
 - Client is direct way and gives access to partition.
 - Abstraction and uses client underneath.
 - IProcessorImplementation.
 - Allow Azure block storage to store offset.
-- Host allows **reader synchronization** for scaling.
+- Host allows **reader synchronization** for scaling. Partitions are shared between multiple running instances automatically. Allows scaling.
