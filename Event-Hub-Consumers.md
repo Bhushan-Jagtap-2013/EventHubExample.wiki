@@ -1,1 +1,1 @@
-Test
+- Consumer can read events from specific offset in partition.
