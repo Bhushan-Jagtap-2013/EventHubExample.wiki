@@ -9,7 +9,7 @@
 ## Partitions
 - Set the number of your partitions to the anticipated number of concurrent consumers.
 - Events are only ordered within partitions.
-- If event order is required, use event partition key to send single type of events.
+- **If event order is required**, use event partition key to send single type of events.
 
 ## Event Hub Processor Client vs Host class
 - Client is direct way and gives access to partition.
