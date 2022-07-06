@@ -1,2 +1,1 @@
-- [Event Hub](https://github.com/Bhushan-Jagtap-2013/EventHubExample/wiki/Event-Hub)
-- [Project overview](https://github.com/Bhushan-Jagtap-2013/EventHubExample/wiki/Project-Overview)
+This project will walk you through the basics of event hub and provide few basic code samples.
